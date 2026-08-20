@@ -3,154 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>J9 Education | Maths with Mrs P</title>
+<title>About Me | J9 Education — Maths with Mrs P</title>
 <link rel="icon" href="assests/logoImage.jpg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar">
-  <img class="logo" src="assests/logoImage.jpg" alt="J9 Education logo">
-  <span class="topbar-name">J9 Education</span>
+
+<header class="site-header">
+  <a class="brand-link" href="index.html">
+    <img class="logo" src="assests/logoImage.jpg" alt="J9 Education logo">
+    <span class="brand-name">J9 Education<small>Maths with Mrs P</small></span>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html" class="active">About me</a>
+    <a href="tutoring.html">Tutoring</a>
+    <a href="careers.html">Careers Fair</a>
+  </nav>
 </header>
-<main class="panels">
-  <!-- Panel 1: About Janine / J9 Education intro -->
-  <section id="hero">
-    <div class="bg-symbol">π</div>
-    <span class="panel-label">01 · About</span>
-    <h1>Janine Peters <span>— "Maths with Mrs P"</span></h1>
-    <div class="tagline">32 years teaching secondary school Maths</div>
-    <p class="about">I'm the founder of J9 Education and "Maths with Mrs P". After 32 years teaching Maths in secondary schools, I now put that knowledge and skill into helping students excel on a more personal level — through bespoke 1:1 and small-group tutoring, plus online courses covering Year 6 SATs, primary-to-secondary transition, GCSE (including AQA Level 2 Further Maths), and the jump from secondary school to A Level Maths.</p>
-  </section>
 
-  <!-- Panel 2: Tuition rates (1:1, small group, online revision) -->
-  <section id="pricing">
-    <div class="bg-symbol">×</div>
-    <span class="panel-label">02 · Pricing</span>
-    <h2 class="section-title">Tuition &amp; Pricing</h2>
-    <div class="price-list">
-      <div class="price-row">
-        <span class="label">One-to-one tuition
-          <span class="sub">Face to face</span>
-        </span>
-        <span class="amount">£50 / hour</span>
-      </div>
-      <div class="price-row">
-        <span class="label">Small group tuition
-          <span class="sub">2–5 students, face to face</span>
-        </span>
-        <span class="amount">£30 pp / hour</span>
-      </div>
-      <div class="price-row">
-        <span class="label">Online revision course
-          <span class="sub">5 × 1-hour sessions</span>
-        </span>
-        <span class="amount">£100 / student</span>
-      </div>
-      <div class="price-subrows">
-        <div class="price-subrow">
-          <span>Higher (aiming grade 7+)</span>
-          <span class="sub">Saturdays 9.45 – 10.45am</span>
-        </div>
-        <div class="price-subrow">
-          <span>Foundation (aiming grade 4)</span>
-          <span class="sub">Saturdays 11am – 12pm</span>
-        </div>
-      </div>
-    </div>
-    <p class="price-note">To request further information, get in touch below.</p>
-  </section>
-
-  <!-- Panel 3: Online revision schedule, split by term; JS below toggles which term shows -->
-  <section id="schedule">
-    <div class="bg-symbol">÷</div>
-    <span class="panel-label">03 · Course Schedule</span>
-    <h2 class="section-title">Online Revision Schedule</h2>
-    <div class="sched-sub">For Years 10 &amp; 11 · Saturday mornings · £100 per student for 5 sessions</div>
-    <div class="term-tabs">
-      <button class="tab-btn active" data-term="t1">Term 1 · Algebra Basics</button>
-      <button class="tab-btn" data-term="t2">Term 2 · Ratio &amp; Proportion</button>
-    </div>
-
-    <div class="term-content active" id="t1">
-      <div class="tier-cols">
-        <div class="tier-col">
-          <h3>Higher (grade 7)</h3>
-          <span class="time">9.45 – 10.45am</span>
-          <ol>
-            <li><span class="date">3 Oct</span>Expanding Brackets</li>
-            <li><span class="date">10 Oct</span>Factorising</li>
-            <li><span class="date">17 Oct</span>Solving Equations</li>
-            <li><span class="date">31 Oct</span>Simultaneous Equations</li>
-            <li><span class="date">7 Nov</span>Changing the Subject</li>
-          </ol>
-        </div>
-        <div class="tier-col">
-          <h3>Foundation (grade 4)</h3>
-          <span class="time">11am – 12pm</span>
-          <ol>
-            <li><span class="date">3 Oct</span>Simplifying (like terms)</li>
-            <li><span class="date">10 Oct</span>Intro to Indices</li>
-            <li><span class="date">17 Oct</span>Solving Equations</li>
-            <li><span class="date">31 Oct</span>Expanding Brackets</li>
-            <li><span class="date">7 Nov</span>Factorising</li>
-          </ol>
-        </div>
-      </div>
-    </div>
-
-    <div class="term-content" id="t2">
-      <div class="tier-cols">
-        <div class="tier-col">
-          <h3>Higher (grade 7)</h3>
-          <span class="time">9.45 – 10.45am</span>
-          <ol>
-            <li><span class="date">14 Nov</span>Problem Solving with Ratio</li>
-            <li><span class="date">21 Nov</span>Combining Ratios</li>
-            <li><span class="date">28 Nov</span>Exchange Rates</li>
-            <li><span class="date">5 Dec</span>Compound Measures</li>
-            <li><span class="date">12 Dec</span>Direct &amp; Inverse Proportion</li>
-          </ol>
-        </div>
-        <div class="tier-col">
-          <h3>Foundation (grade 4)</h3>
-          <span class="time">11am – 12pm</span>
-          <ol>
-            <li><span class="date">14 Nov</span>Simplifying Ratios</li>
-            <li><span class="date">21 Nov</span>Sharing into a Ratio</li>
-            <li><span class="date">28 Nov</span>Best Buys</li>
-            <li><span class="date">5 Dec</span>Problem Solving with Ratio</li>
-            <li><span class="date">12 Dec</span>Combining Ratios</li>
-          </ol>
-        </div>
-      </div>
+<main class="about-main">
+  <section class="about-hero">
+    <img src="assests/headshot.jpg" alt="Janine Peters">
+    <div>
+      <h1>Janine Peters</h1>
+      <div class="tagline">Founder of J9 Education &amp; "Maths with Mrs P"</div>
+      <p class="intro">Hi, I'm Janine — I taught Maths in secondary schools for 32 years. Alongside my teaching role I was also a school Careers Leader for 16 years, so I now run two things under the J9 Education name: maths tutoring, and careers fairs for schools across East Sussex.</p>
     </div>
   </section>
 
-  <!-- Panel 4: Student/parent testimonials -->
-  <section id="quotes">
-    <div class="bg-symbol">+</div>
-    <span class="panel-label">04 · Reviews</span>
-    <h2 class="section-title">What Students Say</h2>
-    <div class="quote-list">
-      <blockquote class="quote">
-        <p>"Really kind and patient, alters her teaching style to suit all levels, and helped boost my confidence in maths as well as my grade from a 5 to an 8"</p>
-        <cite>— Miles Bruce</cite>
-      </blockquote>
-      <blockquote class="quote">
-        <p>"A fantastic teacher who will always go out of her way to make the lives of her students easier"</p>
-        <cite>— Lennard Bonney</cite>
-      </blockquote>
-    </div>
-  </section>
+  <div class="about-grid">
+    <article class="about-card">
+      <img class="card-logo" src="assests/logoImage.jpg" alt="Maths with Mrs P">
+      <h2>Maths with Mrs P — Tutoring</h2>
+      <p>I've decided to put my knowledge and skills into helping students excel in maths on a more personal level, through bespoke 1:1 and small-group tutoring. I also offer online courses to help students prepare for their Year 6 SATs, transition from primary to secondary school, prepare for GCSE exams — including the AQA Level 2 Further Maths qualification — and make the jump from GCSE to A Level Maths.</p>
+      <a class="cta-btn cta-btn--blue" href="tutoring.html">Explore tutoring →</a>
+    </article>
+
+    <article class="about-card">
+      <img class="card-logo" src="assests/careers-logo.png" alt="East Sussex Schools Careers Fairs">
+      <h2>East Sussex Schools Careers Fairs</h2>
+      <p>For 16 years I was the Careers Leader at my school, where I planned and delivered careers fairs for my own and other local schools. I want to continue that work and provide good-quality events for students across East Sussex. The large fairs are FREE for schools and students to attend — that's made possible by sponsors, so if you're interested in sponsoring a fair in Eastbourne or Hastings, please get in touch. I'm also happy to plan smaller fairs for individual schools, especially local primary schools — get in touch to discuss your needs and a rate.</p>
+      <a class="cta-btn cta-btn--orange" href="careers.html">Explore careers fairs →</a>
+    </article>
+  </div>
 </main>
 
-  <!-- Bottom bar: single source of contact info for the whole page -->
-  <footer class="contact-bar">
-    <span class="item"><b>Email</b> <a href="mailto:j9education@outlook.com">j9education@outlook.com</a></span>
-    <span class="item"><b>Phone</b> 07876 630038</span>
-    <span class="item"><b>Facebook</b> j9education</span>
-  </footer>
+<footer class="contact-bar">
+  <span class="item"><b>Email</b> <a href="mailto:j9education@outlook.com">j9education@outlook.com</a></span>
+  <span class="item"><b>Phone</b> 07876 630038</span>
+  <span class="item"><b>Facebook</b> j9education</span>
+</footer>
 
-<script src="script.js"></script>
 </body>
 </html>
