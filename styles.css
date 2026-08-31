@@ -381,6 +381,21 @@ p{ line-height:1.6; }
 .tutoring-page .cta-line a{ color:var(--blue-dark); }
 
 /* ---------- About page ---------- */
+/* Eastbourne pier at sunset as a fixed backdrop, tinted with the
+   brand purple so it reads as "our" photo rather than a stock image,
+   and darkened enough that white hero text stays legible over any
+   part of it. */
+body.home-page{
+  background:
+    linear-gradient(180deg, rgba(37,20,54,0.45) 0%, rgba(37,20,54,0.35) 40%, rgba(37,20,54,0.75) 100%),
+    url("assests/eastbournePicture.jpeg") center 65% / cover no-repeat fixed;
+}
+@media (max-width:760px){
+  /* background-attachment:fixed is janky/unsupported on many mobile
+     browsers — let it scroll with the page there instead. */
+  body.home-page{ background-attachment:scroll; }
+}
+
 .about-main{
   flex:1 1 auto;
   max-width:64rem;
@@ -392,19 +407,27 @@ p{ line-height:1.6; }
   display:flex;
   align-items:center;
   gap:1.6rem;
-  margin-bottom:2rem;
   flex-wrap:wrap;
+  margin-bottom:2rem;
+  padding:1.8rem 2rem;
+  background:rgba(255,255,255,0.14);
+  border:1px solid rgba(255,255,255,0.3);
+  border-radius:20px;
+  backdrop-filter:blur(12px) saturate(130%);
+  -webkit-backdrop-filter:blur(12px) saturate(130%);
+  box-shadow:0 10px 32px rgba(20,10,30,0.28);
 }
 .about-hero img{
   width:8.5rem;
   height:8.5rem;
   border-radius:50%;
   object-fit:cover;
-  box-shadow:var(--shadow);
+  border:3px solid rgba(255,255,255,0.75);
+  box-shadow:0 6px 20px rgba(20,10,30,0.35);
 }
-.about-hero h1{ font-size:clamp(1.5rem,3.4vw,2.1rem); margin-bottom:0.3rem; }
-.about-hero .tagline{ color:var(--brand); font-weight:700; font-size:0.95rem; margin-bottom:0.4rem; }
-.about-hero .intro{ color:var(--ink-soft); max-width:38rem; }
+.about-hero h1{ color:#fff; font-size:clamp(1.5rem,3.4vw,2.1rem); margin-bottom:0.3rem; text-shadow:0 2px 12px rgba(0,0,0,0.3); }
+.about-hero .tagline{ color:#f2d9ff; font-weight:700; font-size:0.95rem; margin-bottom:0.4rem; }
+.about-hero .intro{ color:rgba(255,255,255,0.92); max-width:38rem; }
 
 .about-grid{
   display:grid;
