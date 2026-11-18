@@ -17,62 +17,38 @@ const SUMMER_TRANSITION_PRICE = null;
 const COURSE_TERMS = [
   {
     id: "t1",
-    label: "Term 1 · Algebra Basics",
-    heading: "Autumn Term 1 2026 — Focus on Algebra Basics",
+    label: "Term 1 · Geometry",
+    heading: "Spring Term 1 2027 — Focus on Geometry",
     tiers: [
-      {
-        name: "Higher",
-        note: "aiming for grade 7",
-        time: "9.45am – 10.45am",
-        sessions: [
-          { date: "3rd Oct", topic: "Expanding Brackets" },
-          { date: "10th Oct", topic: "Factorising" },
-          { date: "17th Oct", topic: "Solving Equations" },
-          { date: "31st Oct", topic: "Simultaneous Equations" },
-          { date: "7th Nov", topic: "Changing the Subject" }
-        ]
-      },
       {
         name: "Foundation",
         note: "aiming for grade 4",
-        time: "11am – 12pm",
+        time: "10.30 – 11.30am",
         sessions: [
-          { date: "3rd Oct", topic: "Simplifying (collecting like terms)" },
-          { date: "10th Oct", topic: "Introduction to Indices" },
-          { date: "17th Oct", topic: "Solving Equations" },
-          { date: "31st Oct", topic: "Expanding Brackets" },
-          { date: "7th Nov", topic: "Factorising" }
+          { date: "9th Jan", topic: "Basic Angle facts" },
+          { date: "16th Jan", topic: "Angles on Parallel Lines" },
+          { date: "23rd Jan", topic: "Interior and Exterior Angles in Polygons" },
+          { date: "30th Jan", topic: "Pythagoras Theorem" },
+          { date: "6th Feb", topic: "Trigonometry" }
         ]
       }
     ]
   },
   {
     id: "t2",
-    label: "Term 2 · Ratio & Proportion",
-    heading: "Autumn Term 2 2026 — Focus on Ratio and Proportion",
+    label: "Term 2 · Statistics",
+    heading: "Spring Term 2 2027 — Focus on Statistics",
     tiers: [
-      {
-        name: "Higher",
-        note: "aiming for grade 7",
-        time: "9.45am – 10.45am",
-        sessions: [
-          { date: "14th Nov", topic: "Problem Solving with Ratio" },
-          { date: "21st Nov", topic: "Combining Ratios" },
-          { date: "28th Nov", topic: "Exchange Rates" },
-          { date: "5th Dec", topic: "Compound Measures" },
-          { date: "12th Dec", topic: "Direct & Inverse Proportion" }
-        ]
-      },
       {
         name: "Foundation",
         note: "aiming for grade 4",
-        time: "11am – 12pm",
+        time: "10.30 – 11.30am",
         sessions: [
-          { date: "14th Nov", topic: "Simplifying Ratios" },
-          { date: "21st Nov", topic: "Sharing an amount into a Ratio" },
-          { date: "28th Nov", topic: "Best Buys" },
-          { date: "5th Dec", topic: "Problem Solving with Ratio" },
-          { date: "12th Dec", topic: "Combining Ratios" }
+          { date: "20th Feb", topic: "Probability Basics" },
+          { date: "27th Feb", topic: "Probability using Venn diagrams and Tree diagrams" },
+          { date: "6th Mar", topic: "Types of Charts and Graphs used for displaying data" },
+          { date: "13th Mar", topic: "Averages from lists of data" },
+          { date: "20th Mar", topic: "Averages from data in a table" }
         ]
       }
     ]

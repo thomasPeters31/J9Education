@@ -493,3 +493,19 @@ body.home-page{
 .contact-bar a{ color:#fff; text-decoration:none; font-weight:600; }
 .contact-bar a:hover{ text-decoration:underline; }
 .contact-bar b{ text-transform:uppercase; letter-spacing:0.08em; font-size:0.78em; opacity:0.85; }
+
+/* ---------- Careers hero: logo · "Working in Partnership with" · logo ---------- */
+.partner-hero{ display:flex; align-items:center; flex-wrap:wrap; gap:0.9rem; }
+.partner-hero .hero-logo{ margin-bottom:0; }
+.partner-hero .partner-text{ font-weight:700; color:var(--ink-soft); font-size:0.95rem; }
+.partner-hero .hero-logo--college{ height:5rem; margin:-1rem 0; mix-blend-mode:multiply; } /* source JPG is 16:9 with wide white margins */
+
+/* Single-tier course pages (Spring 2027 is Foundation only) */
+.course-info{ margin:0.4rem 0 0.8rem; }
+.tier-cols:has(> .tier-col:only-child){ grid-template-columns:minmax(0,26rem); }
+
+/* Classes replacing former inline styles (lets the CSP forbid inline CSS) */
+.cta-line--spaced{ margin-top:1rem; }
+.h-flush{ margin-top:0; }
+.tier-note-inline{ font-weight:400; }
+img[hidden]{ display:none; }

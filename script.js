@@ -62,6 +62,14 @@ function renderCourseSchedule(){
     heading.innerHTML = `<strong>${term.heading}</strong>`;
     panel.appendChild(heading);
 
+    const info = document.createElement('ul');
+    info.className = 'course-info';
+    info.innerHTML = `
+      <li>Online revision courses (suitable for students in Years 10 and 11)</li>
+      <li>5 x 1-hour sessions Saturday mornings</li>
+      <li>${typeof ONLINE_COURSE_PRICE !== 'undefined' ? ONLINE_COURSE_PRICE : ''}</li>`;
+    panel.appendChild(info);
+
     const cols = document.createElement('div');
     cols.className = 'tier-cols';
     term.tiers.forEach(tier=>{
@@ -71,7 +79,7 @@ function renderCourseSchedule(){
         `<li><span class="sess-date">${s.date}</span>${s.topic}</li>`
       ).join('');
       col.innerHTML = `
-        <h4>${tier.name} <span style="font-weight:400;">(${tier.note})</span></h4>
+        <h4>${tier.name} <span class="tier-note-inline">(${tier.note})</span></h4>
         <span class="tier-note">${tier.time}</span>
         <ol>${sessions}</ol>
       `;
@@ -100,8 +108,33 @@ function fillPriceholders(){
   });
 }
 
+// Links with data-goto-tab="panel-id" switch to that tab in the main tab bar.
+function initTabLinks(){
+  document.querySelectorAll('[data-goto-tab]').forEach(link=>{
+    link.addEventListener('click', (e)=>{
+      const btn = document.querySelector(`[data-tabs="main"] .tab-btn[data-target="${link.dataset.gotoTab}"]`);
+      if(!btn) return;
+      e.preventDefault();
+      btn.click();
+      window.scrollTo({top:0});
+    });
+  });
+}
+
+// Hide an image that fails to load (e.g. a logo file not yet uploaded).
+// Done here rather than via an inline onerror so the CSP can ban inline JS.
+function hideBrokenImages(){
+  document.querySelectorAll('img.hero-logo--college').forEach(img=>{
+    const hide = ()=>{ img.hidden = true; };
+    img.addEventListener('error', hide);
+    if(img.complete && img.naturalWidth === 0) hide();
+  });
+}
+
 document.addEventListener('DOMContentLoaded', ()=>{
+  hideBrokenImages();
   initTabs('main');
+  initTabLinks();
   renderCourseSchedule();
   fillPriceholders();
 });

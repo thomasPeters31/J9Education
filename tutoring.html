@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tutoring | J9 Education — Maths with Mrs P</title>
 <link rel="icon" href="assests/logoImage.jpg">
@@ -78,7 +80,7 @@
     <h3>Upcoming Saturday sessions</h3>
     <p class="scroll-hint">Choose a term to see the session dates and times.</p>
     <div id="term-schedule"><!-- Rendered from COURSE_TERMS in content.js — edit dates there, not here. --></div>
-    <p class="cta-line" style="margin-top:1rem;">To request further information or book a place, please email <a href="mailto:j9education@outlook.com">j9education@outlook.com</a>.</p>
+    <p class="cta-line cta-line--spaced">To request further information or book a place, please email <a href="mailto:j9education@outlook.com">j9education@outlook.com</a>.</p>
   </section>
 
   <section id="panel-testimonials" class="tab-panel">
@@ -113,7 +115,7 @@
     <p class="scroll-hint">This section is longer than the others, so it scrolls in its own box below rather than stretching the page.</p>
     <div class="terms-scrollbox">
       <section>
-        <h3 style="margin-top:0;">One-to-One &amp; Small-Group Tuition</h3>
+        <h3 class="h-flush">One-to-One &amp; Small-Group Tuition</h3>
         <p>Students are given a regular time slot which stays the same throughout the arrangement.</p>
         <h4>Payment</h4>
         <p>Payment is required by bank transfer or in cash at the start of each face-to-face session. For online tutoring sessions, payment must be made via bank transfer at least one hour before the session — links to online sessions are sent once payment has been received.</p>

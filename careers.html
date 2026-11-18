@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Careers Fair | J9 Education — East Sussex Schools Careers Fairs</title>
 <link rel="icon" href="assests/logoImage.jpg">
@@ -22,13 +24,15 @@
     </nav>
   </header>
 
-  <div class="page-hero">
+  <div class="page-hero partner-hero">
     <img class="hero-logo" src="assests/careers-logo.png" alt="East Sussex Schools Careers Fairs">
-    <p>Free careers fairs for East Sussex schools, made possible by sponsors. Pick a topic below — the page won't jump, it just swaps in place.</p>
+    <span class="partner-text">Working in Partnership with</span>
+    <img class="hero-logo hero-logo--college" src="assests/eastSussexCollege.jpg" alt="East Sussex College Group">
   </div>
 
   <nav class="tab-bar tab-bar--orange" data-tabs="main" role="tablist" aria-label="Careers Fair sections">
-    <button type="button" class="tab-btn active" data-target="panel-events" role="tab" aria-selected="true">Upcoming Events</button>
+    <button type="button" class="tab-btn active" data-target="panel-intro" role="tab" aria-selected="true">Careers Fairs</button>
+    <button type="button" class="tab-btn" data-target="panel-events" role="tab" aria-selected="false">Upcoming Events</button>
     <button type="button" class="tab-btn" data-target="panel-sponsor" role="tab" aria-selected="false">Sponsor Information</button>
     <button type="button" class="tab-btn" data-target="panel-school" role="tab" aria-selected="false">School Information</button>
     <button type="button" class="tab-btn" data-target="panel-exhibitor" role="tab" aria-selected="false">Exhibitor Information</button>
@@ -37,58 +41,51 @@
 
 <main class="tab-panels" data-panels="main">
 
-  <section id="panel-events" class="tab-panel active">
-    <h2>Upcoming Events</h2>
+  <section id="panel-intro" class="tab-panel active">
+    <h2>East Sussex Schools Careers Fairs</h2>
+    <p>Alongside my teaching role, for 16 years I was the Careers Leader at my school. As part of this role, I planned and delivered careers fairs for mine and other local schools.</p>
+    <p>I am continuing this work by working in partnership with East Sussex College Group to provide good quality events for students from secondary schools within East Sussex.</p>
+    <p>For 2027 we will be hosting careers fairs at both the Lewes and Hastings Campuses.</p>
+    <p>These large careers fairs will be <strong>FREE</strong> of charge to enable <strong>ALL</strong> students to have access to them, they will also be <strong>FREE</strong> to exhibitors.</p>
+    <p>To help schools transport their pupils to the events we ask for the cost of coaches to be covered through <strong>SPONSORSHIP</strong>. If you are interested in becoming a Sponsor for a fair in either Lewes or Hastings please get in touch so we can discuss the level of sponsorship.</p>
+  </section>
+
+  <section id="panel-events" class="tab-panel">
+    <h2>UPCOMING FAIRS:</h2>
     <ul class="event-list">
       <li class="event-card">
-        <span class="event-name">Ocklynge Junior School</span>
-        <span class="event-when">Tuesday 24th November · 2pm – 3pm</span>
-      </li>
-      <li class="event-card">
-        <span class="event-name">Eastbourne Secondary Schools Careers Fair</span>
-        <span class="event-when">Thursday 11th March 2027 · 9am – 3pm</span>
-        <span class="event-where">Eastbourne Sports Park</span>
+        <span class="event-name">Lewes Secondary Schools Careers Fair</span>
+        <span class="event-when"><strong>2nd March</strong> 2027</span>
+        <span class="event-where">East Sussex College, Mountfield Road, Lewes BN7 2XH</span>
+        <!-- TODO: add Lewes fair time once Janine confirms (not given in her emails). -->
       </li>
       <li class="event-card">
         <span class="event-name">Hastings Secondary Schools Careers Fair</span>
-        <span class="event-when">Date to be confirmed · 9am – 3pm</span>
+        <span class="event-when"><strong>15th April</strong> 2027 · 9am – 3pm</span>
         <span class="event-where">East Sussex College, Station Plaza, Hastings</span>
       </li>
     </ul>
   </section>
 
   <section id="panel-sponsor" class="tab-panel">
-    <h2>Interested in becoming a Sponsor?</h2>
-    <p>The large Careers Fairs in Eastbourne and Hastings are FREE for schools and their students to attend. To make this happen, we rely on the kind sponsorship of companies and colleges — sponsorship covers the cost of putting together the fair, along with venue fees, coaches for schools, printing costs and refreshments for exhibitors.</p>
-    <p>All sponsors have their logo on promotional material and an advert in the A5 show guide.</p>
-    <h3>Sponsorship levels</h3>
-    <div class="sponsor-levels">
-      <div class="sponsor-tier">
-        <span class="amount">£2000</span>
-        <span class="desc">Full-page advert in the show guide</span>
-      </div>
-      <div class="sponsor-tier">
-        <span class="amount">£1000</span>
-        <span class="desc">Half-page advert in the show guide</span>
-      </div>
-    </div>
-    <p class="cta-line">Please get in touch if you'd like to sponsor one or both events this year — email <a href="mailto:j9education@outlook.com">j9education@outlook.com</a> or call <a href="tel:07876630038">07876 630038</a>.</p>
+    <h2>Interested in becoming a <strong>SPONSOR</strong>?</h2>
+    <p>These Careers fairs in Lewes and Hastings are <strong>FREE</strong> for schools and their students to attend. In addition to this, we want to be able to support schools in transporting their students to the event. To enable this to happen we rely on the kind sponsorship of companies and colleges. Sponsorship covers the cost of coaches. All sponsors will have their Logos on all promotional material and an advert in the A5 show guide.</p>
+    <p>Please do get in touch if you would like to sponsor one or both events this year.</p>
+    <p class="cta-line">Email me on <a href="mailto:j9education@outlook.com">j9education@outlook.com</a> or call me on <a href="tel:07876630038">07876 630038</a></p>
   </section>
 
   <section id="panel-school" class="tab-panel">
     <h2>Information for Schools</h2>
-    <h3>Primary Schools</h3>
-    <p>If you'd like help organising a careers fair for your Year 5 or 6 students, please contact me to discuss your needs and arrange a date. (Please note there is a fee for me to organise a fair for your school.)</p>
-    <h3>Secondary Schools</h3>
-    <p>Please email me to request a booking form if you'd like to arrange for your students in Years 9, 10 or 11 to attend one of our large fairs in either Eastbourne or Hastings. (These large careers fairs are FREE for secondary schools — funding is secured via sponsorship.)</p>
-    <p class="cta-line">Email <a href="mailto:j9education@outlook.com">j9education@outlook.com</a> or call <a href="tel:07876630038">07876 630038</a>.</p>
+    <p>Please email me to request a booking form if you would like to arrange for your students in Years 9, 10 or 11 to attend one of our fairs in either Lewes or Hastings.</p>
+    <p>Train Travel to the fairs is encouraged but we also aim to be able to provide coaches for schools, this is only possible if we receive kind donations from sponsors. Any coaches we can secure will be offered to schools on a first come first served basis.</p>
+    <p class="cta-line">Email me on <a href="mailto:j9education@outlook.com">j9education@outlook.com</a> or call me on <a href="tel:07876630038">07876 630038</a></p>
   </section>
 
   <section id="panel-exhibitor" class="tab-panel">
-    <h2>Want to Exhibit at a Fair?</h2>
-    <p>If you'd like to exhibit at one of the careers fairs, please email me to request a booking form for the relevant fair. It's FREE to exhibit, but the large fairs in Eastbourne and Hastings will only go ahead if we receive enough sponsorship — if you're considering becoming a sponsor, take a look at Sponsor Information above, or give me a call for a chat.</p>
-    <p>Where possible, we ask that exhibitors provide an activity or game for students to engage with, to help them understand your profession. If you exhibit at one of the large secondary school fairs in Eastbourne or Hastings, your logo will be printed in the A5 show guide.</p>
-    <p class="cta-line">Email <a href="mailto:j9education@outlook.com">j9education@outlook.com</a> or call <a href="tel:07876630038">07876 630038</a>.</p>
+    <h2>Want to <strong>Exhibit</strong> at a Fair?</h2>
+    <p>If you would like to <strong>Exhibit</strong> at one of the careers fairs, please email me to request booking form for the relevant fair. It is <strong>FREE</strong> to exhibit. We do ask that where possible Exhibitors provide an activity or game for the students to be able to engage with to help them have an understanding of your profession. All exhibitors will have their logo printed in the A5 event guide.</p>
+    <p>If you are considering being a <strong>SPONSOR</strong>, please check out our <a href="#panel-sponsor" data-goto-tab="panel-sponsor"><strong>SPONSOR INFORMATION PAGE</strong></a> or give me a call for a chat!</p>
+    <p class="cta-line">Email me on <a href="mailto:j9education@outlook.com">j9education@outlook.com</a> or call me on <a href="tel:07876630038">07876 630038</a></p>
   </section>
 
 </main>
